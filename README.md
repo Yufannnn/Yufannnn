@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,52:0b3b5a,100:12D640&text=Yufan%20Zhu&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=LLM%20Systems%20Security%20%E2%80%A2%20Privacy-Preserving%20ML%20%E2%80%A2%20NUS&descAlignY=59&descSize=17&animation=fadeIn" alt="Yufan Zhu — LLM Systems Security, Privacy-Preserving ML, NUS" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=12D640&center=true&vCenter=true&width=760&lines=CS+PhD+student+%40+National+University+of+Singapore;Breaking+LLM+systems+to+make+them+safer;Building+private+and+trustworthy+AI+systems" alt="Typing introduction" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=12D640&center=true&vCenter=true&width=760&lines=CS+PhD+candidate+%40+National+University+of+Singapore;Breaking+LLM+systems+to+make+them+safer;Building+private+and+trustworthy+AI+systems" alt="Typing introduction" /></a>
 
 <a href="https://github.com/Yufannnn"><img src="https://img.shields.io/badge/GitHub-You%20are%20here-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 <a href="https://yufannnn.github.io"><img src="https://img.shields.io/badge/Research%20website-12D640?style=for-the-badge&logo=githubpages&logoColor=white" alt="Research website" /></a>
@@ -20,7 +20,7 @@
 
 ```python
 class Yufan:
-    role = "Computer Science PhD Student @ NUS"
+    role = "Computer Science PhD Candidate @ NUS"
     mission = "Make LLM systems secure, private, and trustworthy"
     research = {
         "llms_and_nlp": ["LLM security", "privacy evaluation", "natural language processing"],
